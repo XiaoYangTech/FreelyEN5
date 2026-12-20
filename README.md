@@ -84,3 +84,7 @@ sh install-linux-launchers.sh --remove
 - 作者：B站 **小杨聊科技**（[哔哩哔哩主页](https://space.bilibili.com/413043448)）
 
 维护者可以查看 [技术与维护说明](docs/MAINTENANCE.md)。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)，可自由使用、修改与分发。
